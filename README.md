@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MNIST Handwritten Digit Recognition using CNN
 
 ## Project Overview
@@ -128,3 +129,7 @@ streamlit run app.py
 Integrated MSc Data Science Student
 
 GitHub: [sangamithrak-ds](https://github.com/sangamithrak-ds)
+=======
+# mnist-cnn-digit-recognition
+Handwritten Digit Recognition using Convolutional Neural Networks and TensorFlow
+>>>>>>> origin/main
