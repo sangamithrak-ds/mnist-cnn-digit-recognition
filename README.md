@@ -1,5 +1,8 @@
-<<<<<<< HEAD
-# MNIST Handwritten Digit Recognition using CNN
+# MNIST CNN Digit Recognition
+
+**Live Demo:** [Try the Handwritten Digit Recognition App](https://mnist-cnn-digit-recognition-cpdwmurhvfqkphapprxofme.streamlit.app/)
+
+A Convolutional Neural Network (CNN) application that recognizes handwritten digits from 0 to 9 using TensorFlow and Streamlit.
 
 ## Project Overview
 
@@ -119,7 +122,7 @@ streamlit run app.py
 
 - Improve image preprocessing.
 - Add a handwritten digit drawing canvas.
-- Deploy the application online.
+- Add more image preprocessing techniques.
 - Improve prediction performance on different handwriting styles.
 
 ## Author
@@ -129,7 +132,3 @@ streamlit run app.py
 Integrated MSc Data Science Student
 
 GitHub: [sangamithrak-ds](https://github.com/sangamithrak-ds)
-=======
-# mnist-cnn-digit-recognition
-Handwritten Digit Recognition using Convolutional Neural Networks and TensorFlow
->>>>>>> origin/main
