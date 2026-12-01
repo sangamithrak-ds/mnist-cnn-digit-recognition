@@ -1,6 +1,6 @@
 # MNIST CNN Digit Recognition
 
-**Live Demo:** [Try the Handwritten Digit Recognition App](https://mnist-cnn-digit-recognition-cpdwmurhvfqkphapprxofme.streamlit.app/)
+**Live Demo:** [Try the Handwritten Digit Recognition App](https://mnist-cnn-digit-recognition.streamlit.app/)
 
 A Convolutional Neural Network (CNN) application that recognizes handwritten digits from 0 to 9 using TensorFlow and Streamlit.
 
